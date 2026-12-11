@@ -1,0 +1,8 @@
+python -m app.versions.cli index v1
+python -m app.versions.cli run v1
+python -m app.versions.cli judge v1 --every 2 --sleep 10
+python -m app.versions.cli summary v1
+python -m app.versions.cli save v1
+python -m app.versions.cli compare
+
+
