@@ -6,6 +6,21 @@ RAG-Bench evaluates three retrieval setups against the same 105 questions about 
 
 > **Headline:** From v1 to v3, context relevancy increased from **0.107 to 0.267** and estimated generation cost per query decreased **34%**. Answer correctness remained similar (0.893 to 0.907), and no unanswerable question was answered. V3's trade-off is a modest regression on multi-hop questions compared with v2.
 
+## Contents
+
+- [At a glance](#at-a-glance)
+- [Results](#results)
+- [What changed](#what-changed)
+- [Offline retrieval check](#offline-retrieval-check)
+- [Why RAG-Bench](#why-rag-bench)
+- [Architecture](#architecture)
+- [Quick start](#quick-start)
+- [Reproduce the experiments](#reproduce-the-experiments)
+- [Metrics](#metrics)
+- [Limitations](#limitations)
+- [Project layout](#project-layout)
+- [Technology](#technology)
+
 ## At a glance
 
 - **Dataset:** 105 questions: 40 single-fact, 25 multi-part, 20 multi-hop, and 20 unanswerable.
@@ -226,5 +241,4 @@ frontend/
 ## Technology
 
 Python, FastAPI, PyMuPDF, Gemini embeddings, Qdrant, LangChain, Groq, DeepEval, Next.js, React, and Recharts.
-#   R A G - B e n c h  
- 
+#
